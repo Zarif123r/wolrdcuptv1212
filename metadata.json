@@ -1,0 +1,6 @@
+{
+  "name": "FIFA World Cup LiveTV",
+  "description": "High-performance low-latency stream player for FIFA World Cup matches with built-in mixed-content proxying and admin management panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
